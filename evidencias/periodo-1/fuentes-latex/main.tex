@@ -1,0 +1,736 @@
+% ============================================================
+% DOCUMENTO ACUMULATIVO DEL PROYECTO
+% Emprendimiento e Innovación — Grado 10
+% Etapas incluidas: C1–C4 (pegar las suyas), C5, C6 (plantilla)
+% Etapas futuras: C7–C10 (marcadores al final)
+% Todo lo que dice [LLENAR: ...] debe reemplazarse con contenido del grupo.
+% No dupliquen secciones anteriores; solo añadan las nuevas.
+% ============================================================
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Paquetes ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- Formato ----------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{1.3}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+% Marcador visible para lo que falta llenar
+\newcommand{\llenar}[1]{\textcolor{red}{[LLENAR: #1]}}
+
+
+% Ficha de una oportunidad de C1 (7 filas)
+\newcommand{\oportunidad}[8]{%
+  \par\medskip\noindent\textbf{#1}\par\smallskip
+  {\small\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.4cm} Y@{}}
+    \toprule
+    Lugar & #2 \\
+    Situación & #3 \\
+    Necesidad / Problema / Incomodidad & #4 \\
+    ¿A quién afecta? & #5 \\
+    Evidencia & #6 \\
+    ¿Por qué importa? & #7 \\
+    Posible solución & #8 \\
+    \bottomrule
+  \end{tabularx}}\par}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textit{Las filas en la cafetería durante el descanso}}
+\rhead{Grado 10}
+\cfoot{\thepage}
+
+% ---------- Datos del proyecto (editar solo aquí) ----------
+\newcommand{\titulo}{Las filas en la cafetería durante el descanso}
+\newcommand{\integrantes}{Sebastián Lozano; Alejandro Camargo}
+\newcommand{\grado}{Grado 10E}
+\newcommand{\fechaact}{24 de octubre de 2026}
+
+\begin{document}
+
+% ============================================================
+% PORTADA / ENCABEZADO
+% ============================================================
+\begin{center}
+  {\LARGE \textbf{\titulo}}\\[0.6em]
+  {\large Emprendimiento e Innovación}\\[0.8em]
+  \textbf{Integrantes:} \integrantes\\
+  \textbf{Grado:} \grado\\
+  \textbf{Última actualización:} \fechaact
+\end{center}
+\vspace{0.5em}
+\hrule
+
+
+% ============================================================
+% C1–C4 (conservar lo que ya tienen; no reconstruir)
+% ============================================================
+\section*{C1--C4: Etapas anteriores}
+\addcontentsline{toc}{section}{C1--C4: Etapas anteriores}
+\section*{C1: Oportunidades a nuestro alrededor}
+
+\textbf{Grado:} 10\textdegree{}E \quad \textbf{Fecha:} 3 de septiembre de 2026 \quad \textbf{Integrantes:} Sebastián Lozano; Alejandro Camargo
+
+\subsection*{Ideas de nuestro salón de clase}
+\begin{enumerate}[leftmargin=*, itemsep=0pt]
+  \item Guías de computacional
+  \item Reuniones para misas o información
+  \item Preguntas teóricas (sin que sean del cuerpo humano)
+  \item Música de la pausa
+\end{enumerate}
+
+\subsection*{Oportunidades registradas}
+
+\oportunidad{Oportunidad 1}
+  {Cafetería del colegio}
+  {Los estudiantes esperan en una fila larga.}
+  {Los estudiantes pasan mucho tiempo de su descanso esperando en una fila para el almuerzo.}
+  {Estudiantes y personal de la cafetería.}
+  {Se observan largas filas.}
+  {Los estudiantes tienen muy poco tiempo para jugar.}
+  {Colocar máquinas como las de McDonald's y hacer pick up.}
+
+\oportunidad{Oportunidad 2}
+  {Quilombera}
+  {Los estudiantes grandes siempre son expulsados, los pequeños no.}
+  {A los estudiantes grandes los echan de su espacio de juego cuando no les pertenece, pero a los pequeños no, a pesar de que no sea su espacio de juego.}
+  {A los estudiantes grandes que quieren jugar.}
+  {Los profes siempre nos echan y, cuando les decimos algo, no hacen nada.}
+  {Porque los estudiantes quieren divertirse y les quitan sus espacios.}
+  {NA}
+
+\oportunidad{Oportunidad 3}
+  {Baños del colegio}
+  {Los estudiantes se sienten incómodos al entrar al baño por malos olores.}
+  {Los estudiantes se sienten incómodos al entrar al baño porque hay malos olores.}
+  {A los estudiantes.}
+  {Quejas por olor cada vez que entran al baño.}
+  {Porque los estudiantes se deberían sentir cómodos al entrar.}
+  {NA}
+
+\oportunidad{Oportunidad 4}
+  {Aulas de clase}
+  {Siempre hay basura o papeles dentro de las mesas.}
+  {Siempre se encuentran basuras o papeles dentro de las mesas y a los estudiantes se les hace incómodo el estudio con esta basura en las mesas.}
+  {Afecta a los estudiantes durante las horas de clase.}
+  {A veces los estudiantes cambian de mesa por los olores que despiden.}
+  {Porque el espacio de clase debe estar limpio y pacífico para concentrarse.}
+  {NA}
+
+\oportunidad{Oportunidad 5}
+  {Centros de refill de agua}
+  {Los estudiantes llegan muy tarde a clase por rellenar el botellito.}
+  {Los sitios para rellenar agua son muy pocos, están muy alejados de todo y tienen muy poca potencia, por lo que los estudiantes llegan tarde a clase o no pueden tomar agua.}
+  {A los estudiantes.}
+  {Se ponen bolillos AZ por llegadas tarde y la razón es el agua.}
+  {Porque el agua debe ser accesible, y por conseguirla no deberían salir perjudicados.}
+  {NA}
+
+\oportunidad{Oportunidad 6}
+  {Bosque del colegio}
+  {Los estudiantes van a hacer cosas inapropiadas allá.}
+  {Los estudiantes no deberían poder ir al bosque a hacer esa clase de cosas, y es inapropiado y desagradable para quien lo ve.}
+  {A los estudiantes que lo observan.}
+  {Hemos observado esa clase de cosas y siempre pasan ahí.}
+  {Porque la protección y la sana convivencia de todos es importante.}
+  {NA}
+
+\subsection*{Reflexión inicial}
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+  \item \textbf{¿Qué oportunidad parece más interesante para investigar? ¿Por qué?}\\
+    La cafetería del colegio, porque ya tenemos una solución planteada y es la más presente en nuestras vidas escolares.
+  \item \textbf{¿Qué evidencia les hace pensar que esta es una situación real y no una suposición?}\\
+    Que los estudiantes se quejan, se observan largas filas y ya lo han intentado arreglar ellos de manera fallida.
+  \item \textbf{¿Quién podría ayudarles a comprender mejor esta situación?}\\
+    Asobartolina.
+  \item \textbf{¿Qué necesitarían averiguar todavía?}\\
+    No lo sabemos.
+\end{enumerate}
+
+\subsection*{Verificación final}
+\begin{itemize}[leftmargin=*, itemsep=0pt]
+  \item \texttt{[X]} Identifiqué situaciones de mi entorno real.
+  \item \texttt{[X]} Describí lo que realmente observé.
+  \item \texttt{[X]} Identifiqué quiénes están afectados.
+  \item \texttt{[X]} Incluí evidencia en lugar de basarme únicamente en mis opiniones.
+  \item \texttt{[X]} Expliqué por qué la situación podría ser importante.
+  \item \texttt{[X]} No asumí una solución final demasiado pronto.
+\end{itemize}
+
+\bigskip
+\section*{C2: Observar el contexto}
+
+\textbf{Grado:} 10\textdegree{}E \quad \textbf{Fecha:} 11 de septiembre de 2026 \quad \textbf{Integrantes:} Sebastián Lozano Barreneche; Alejandro Camargo
+
+\subsection*{Seleccionen una oportunidad}
+\begin{table}[h]
+  \centering\small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.2cm} Y@{}}
+    \toprule
+    Elemento & Nuestra selección \\
+    \midrule
+    Oportunidad & Oportunidad 1 (cafetería del colegio) \\
+    Lugar & Cafetería del colegio \\
+    Personas involucradas & Estudiantes y personal de Asobartolina \\
+    ¿Por qué observar esta situación? & Porque es lo que nos involucra a todos y nos afecta. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection*{Método de observación}
+\begin{table}[h]
+  \centering\small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.2cm} Y@{}}
+    \toprule
+    Elemento & Nuestro plan de observación \\
+    \midrule
+    ¿Dónde observaremos? & Cafetería del colegio \\
+    ¿Cuándo observaremos? & En los descansos \\
+    ¿A qué prestaremos atención? & A las reacciones de las personas y al tamaño de las filas. \\
+    ¿Quién registrará las observaciones? & Los 2 estudiantes de este trabajo. \\
+    ¿Cómo las registraremos? & En un cuaderno de notas y posteriormente en la guía. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection*{Observación}
+\begin{table}[h]
+  \centering\small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.2cm} Y@{}}
+    \toprule
+    Hora & 9:50 a.\,m., inicio del descanso (11 de septiembre de 2026) \\
+    Lugar & Cafetería del colegio \\
+    Personas involucradas & Estudiantes del colegio al azar, personal de Asobartolina y observadores. \\
+    ¿Qué sucedió? & Los estudiantes preferían volver finalizando el descanso porque la fila estaba muy larga. \\
+    Evidencia: ¿qué vimos o escuchamos? & Escuchamos a unos niños decir: «Volvemos faltando 5 minutos, que de seguro la fila bajó». \\
+    Contexto & La fila estaba demasiado larga. Lunes, primer descanso, cafetería. \\
+    Interpretación / Pregunta & Los estudiantes prefieren irse y hacer otras cosas en su descanso antes que hacer la fila, y prefieren volver finalizando, aunque puedan llegar tarde. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection*{Identifiquen patrones emergentes}
+\begin{table}[h]
+  \centering\small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.2cm} Y@{}}
+    \toprule
+    Pregunta & Nuestros hallazgos \\
+    \midrule
+    ¿Qué ocurrió más de una vez? & Que hay gente que se cuela de las personas que llevan más tiempo en la fila, y también que prefieren volver cuando ya termina el descanso o entre los 5 minutos de clase. \\
+    ¿Cuándo ocurrió la situación con mayor frecuencia? & La situación que más se ve es la crítica de los estudiantes para comprar sus onces de la mañana; normalmente ocurre en ese horario, a las 9:50 a.\,m., y ya se ve una gran inconformidad con la fila. \\
+    ¿Quiénes fueron los más afectados? & Los que no desayunan cuando vienen al colegio y esperan el descanso de la mañana para comer algo, y no alcanzan a comprar nada por tiempo. \\
+    ¿Qué factores contextuales parecieron relevantes? & El tiempo, el orden y la rapidez al atender de los empleados de Asobartolina. Todo eso influye en cómo se llevaron a cabo estos resultados. \\
+    ¿Qué nos sorprendió? & Que a los niños y niñas que no se aguantan las ganas de no haber comido nada, prefieran colarse que afectar el orden y la justicia de la fila. O llegan tarde a clase por comprar algo. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection*{Reflexión inicial}
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+  \item \textbf{¿Qué observaron que no esperaban encontrar?}\\
+    Que hay niños de primaria que sí pueden comprar entre clase, pero los de bachillerato no (obviamente tienen tiempo de sobra para llegar a tiempo a clase).
+  \item \textbf{¿Qué observación proporciona la evidencia más sólida sobre la situación? ¿Por qué?}\\
+    Los niños se cuelan y se saltan su turno, por la variable del tiempo y por necesidad, que no está bien, pero esto les impide llegar tarde y no quedar con hambre, así pueden estar tranquilos de comer. Pero crean un patrón donde nadie cumple el orden de la fila.
+  \item \textbf{¿Qué patrón o comportamiento repetido identificaron?}\\
+    El de «si mi amigo se salta mi turno, yo también lo hago». También un comportamiento es el de comprar cuando ya se acaba el descanso para evitarse esas filas.
+  \item \textbf{¿Qué necesitan observar o comprender todavía?}\\
+    Porque hay tanto desorden y falta de cumplimiento de normas por parte de los estudiantes. Porque no hay más métodos para agilizar las entregas de las comidas de Asobartolina.
+  \item \textbf{¿Algo de lo que observaron cuestionó sus suposiciones iniciales?}\\
+    La verdad no; sinceramente se observa lo mismo: los estudiantes y el servicio donde tienen sus obstáculos, los buenos como los niños que tienen orden y un servicio ágil, y los malos de los niños que faltan a clase por comprar, se cuelan y un servicio lento.
+\end{enumerate}
+
+\subsection*{Verificación final}
+\begin{itemize}[leftmargin=*, itemsep=0pt]
+  \item \texttt{[X]} Observamos un contexto real relacionado con la oportunidad seleccionada.
+  \item \texttt{[X]} Registramos observaciones específicas en lugar de opiniones generales.
+  \item \texttt{[X]} Identificamos a las personas, acciones y contexto involucrados.
+  \item \texttt{[X]} Separamos las observaciones directas de las interpretaciones.
+  \item \texttt{[X]} Buscamos situaciones repetidas o patrones emergentes.
+  \item \texttt{[X]} Utilizamos evidencia para respaldar nuestras observaciones.
+  \item \texttt{[X]} Identificamos lo que todavía necesitamos comprender.
+\end{itemize}
+
+\bigskip
+
+\section*{C3--C4: Escuchar a los usuarios (puntos 3 a 7)}
+
+\textbf{Encuesta aplicada:} «Comprar en la cafetería durante el descanso». Se recogieron 10 respuestas en papel: 8 estudiantes de grado 10 y 2 profesores. Nadie del personal de la cafetería respondió. La muestra es pequeña y no es aleatoria, así que sirve para entender la situación, no para medir a todo el colegio.
+
+\subsection*{3. Realizar la encuesta}
+
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.3cm} Y@{}}
+    \toprule
+    Elemento & Evidencia de los usuarios \\
+    \midrule
+    Usuario / perfil & 8 estudiantes de grado 10 y 2 profesores. Compran en la cafetería: 3 todos los días, 2 una o dos veces por semana y 5 casi nunca. \\
+    Experiencia relevante & La última vez que compraron, 5 de 10 esperaron más de 10 minutos, 3 esperaron entre 5 y 10, 1 esperó entre 2 y 5 (llegó temprano a la fila) y 1 profesor no recuerda. \\
+    Afirmación importante & «Había un gran descontrol, filas largas, colados, entregas retrasadas» (estudiante). «He llegado tarde porque se cuelan, y me he ido sin comer muchas veces» (estudiante). «Muchas veces no puedo aprovechar mi tiempo de descanso» (estudiante). «Los profes tenemos una cafetería aparte, entonces no hay tanta fila» (profesor/a). \\
+    Necesidad o frustración & Poder comprar algo en el descanso sin quedarse sin comer, sin perder el descanso y sin llegar tarde a clase. Lo que lo impide: la fila larga y las personas que se cuelan. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Evidencia de los usuarios (10 respuestas).}
+\end{table}
+
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.2cm} Y@{}}
+    \toprule
+    Pregunta & Resultado (n = 10) \\
+    \midrule
+    1. ¿Con qué frecuencia compras? & Todos los días: 3. Una o dos veces por semana: 2. Casi nunca: 5. \\
+    2. Espera la última vez & Más de 10 minutos: 5. Entre 5 y 10: 3. Entre 2 y 5: 1. No recuerda: 1. \\
+    3. Momento del descanso & Al comienzo: 6. Sin momento fijo: 4. A la mitad o al final: 0. Los 6 que van al comienzo lo hacen porque hay menos fila o para no llegar tarde. \\
+    4. Si la fila es larga (varias respuestas) & Vuelvo más tarde: 8. Me voy sin comprar: 4. Espero mi turno: 3. Le pido a alguien o me uno a un amigo: 2 o 3 (una marca es dudosa). \\
+    5. Efecto en el descanso o la llegada a clase & 8 cuentan algún efecto (llegar tarde, perder el descanso o no comer). 2 dicen que ninguno. \\
+    6. Dónde se demoran más & Esperar mi turno: 8. Esperar a que preparen el pedido: 2. Pagar: 1. Recibir o retirar: 1 (dos personas marcaron dos opciones). \\
+    7. ¿Qué te facilita o dificulta? & Dificulta: 6. Facilita: 4. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Resumen de las respuestas por pregunta.}
+\end{table}
+
+\textbf{Importante:} se registró lo que dijeron los usuarios, sin cambiarlo para que coincidiera con nuestra idea original.
+
+\subsection*{4. Comparar la evidencia}
+
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}Y Y Y@{}}
+    \toprule
+    \textbf{Nuestra observación} (C2, 11 de septiembre, 9:50 a.\,m.) & \textbf{Lo que dijeron los usuarios} & \textbf{Lo que aprendimos} \\
+    \midrule
+    Los estudiantes preferían volver al final del descanso porque la fila estaba muy larga. &
+      8 de 10 vuelven más tarde si la fila es larga. Pero 6 de 10 compran al comienzo del descanso porque ahí hay menos fila; nadie dijo ir a la mitad o al final. &
+      Se confirma que la fila cambia el momento de compra, y se amplía: buscan el comienzo y solo vuelven más tarde cuando ya hay fila. \\
+    Había gente que se colaba y estudiantes que no alcanzaban a comprar por falta de tiempo. &
+      5 de 10 hablan de que la gente se cuela, sin que la encuesta lo preguntara. 4 de 10 se van sin comprar cuando la fila es larga. &
+      Colarse es una queja repetida y está ligada a llegar tarde y quedarse sin comer. \\
+    El orden y la rapidez de la atención pueden influir. &
+      8 de 10 dicen que donde más se demoran es esperando su turno; solo 2 marcaron la preparación del pedido y 1 el pago. Dos personas hablan de atención lenta o entregas retrasadas. &
+      La demora principal está en la fila. Sobre la atención hay pocas respuestas, así que todavía no se puede concluir. \\
+    No habíamos observado nada sobre el pago ni sobre quién no compra. &
+      Un estudiante no compra porque no tiene plata. Otro dice que el carnet le facilita la compra. Otro compra el tiquete en el primer descanso para reclamarlo en el segundo. &
+      Ya existen formas de pago (carnet, tiquete) y la experiencia no es igual para todos. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Comparación entre la observación de C2 y las respuestas de los usuarios.}
+\end{table}
+
+\subsection*{5. ¿Necesidad o solución?}
+
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}Y Y@{}}
+    \toprule
+    \textbf{Necesidad basada en evidencia} & \textbf{Posible solución} \\
+    \midrule
+    Los estudiantes necesitan poder comprar sin perder el descanso ni llegar tarde a clase (5 de 10 esperaron más de 10 minutos; 8 de 10 cuentan algún efecto). &
+      Pantallas de autopedido: elegir y pagar en la pantalla y recoger cuando salga el número. \\
+    Los estudiantes necesitan que se respete el orden de la fila (5 de 10 mencionan que se cuelan). &
+      Turnos o números para recoger el pedido (idea por probar). \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.2cm} Y@{}}
+    \toprule
+    Pregunta & Nuestro análisis \\
+    \midrule
+    ¿Qué necesidad está respaldada por evidencia\,? & Los estudiantes pierden descanso, no comen o llegan tarde por las filas largas: 5 de 10 esperaron más de 10 minutos, 8 de 10 señalan la espera del turno como su mayor demora y 8 de 10 cuentan algún efecto en su descanso o en su llegada a clase. También se repite que la gente se cuela. \\
+    ¿Qué solución estamos asumiendo\,? & Pantallas de autopedido tipo McDonald's (elegir y pagar en la pantalla, alejarse y recoger cuando salga el número). Es una idea nuestra: la encuesta no preguntó por ella y ningún usuario la mencionó, así que todavía es solo una suposición. \\
+    ¿Qué evidencia respalda la necesidad\,? & Preguntas 2, 4, 5 y 6 de la encuesta y la observación de C2. Para la solución todavía no hay evidencia: falta preguntar si la usarían y si el pago o la preparación del pedido también demoran. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection*{6. Revisar nuestra comprensión}
+
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}Y Y Y@{}}
+    \toprule
+    \textbf{Idea original} & \textbf{Evidencia} & \textbf{¿Qué debería cambiar?} \\
+    \midrule
+    La fila afecta a estudiantes, profesores y personal de la cafetería. &
+      7 de los 8 estudiantes cuentan algún efecto. De los 2 profesores, uno dice que las filas han disminuido y otro que su cafetería aparte tiene menos fila, aunque también se va sin comer si ve mucha fila. &
+      Los estudiantes son el usuario principal. Falta preguntar al personal de la cafetería. \\
+    Los estudiantes prefieren volver al final del descanso porque la fila está larga. &
+      6 de 10 compran al comienzo porque hay menos fila. 8 de 10 vuelven más tarde si la fila es larga. Nadie dijo ir a la mitad o al final. &
+      Prefieren el comienzo; volver más tarde es el plan B cuando ya hay fila. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\textbf{Nuestra conclusión:}
+\begin{itemize}[leftmargin=*, itemsep=0pt]
+  \item \texttt{[\,\,]} Nuestra comprensión original está respaldada.
+  \item \texttt{[X]} Nuestra comprensión necesita ser modificada.
+  \item \texttt{[\,\,]} Nuestra comprensión ha cambiado.
+  \item \texttt{[X]} Necesitamos más información.
+\end{itemize}
+
+\textbf{Evidencia más sólida:} 5 de 10 esperaron más de 10 minutos la última vez y 8 de 10 cuentan algún efecto en su descanso o en su llegada a clase.
+
+\textbf{Necesidad más importante de los usuarios:} comprar algo en el descanso sin quedarse sin comer, sin perder el descanso y sin llegar tarde a clase.
+
+\textbf{Algo que aprendimos y que no esperábamos:} que la gente se cuele aparece sin que se preguntara, y que un estudiante no compra por falta de plata, otro usa el carnet y otro compra un tiquete en el primer descanso para reclamarlo en el segundo.
+
+\subsection*{7. Verificación final}
+\begin{itemize}[leftmargin=*, itemsep=0pt]
+  \item \texttt{[X]} Identificamos a los usuarios relevantes (estudiantes y profesores; falta el personal de la cafetería).
+  \item \texttt{[X]} Hicimos preguntas abiertas y registramos las respuestas.
+  \item \texttt{[X]} Comparamos la evidencia con nuestras observaciones.
+  \item \texttt{[X]} Identificamos una necesidad basada en evidencia.
+  \item \texttt{[X]} Separamos las necesidades de las posibles soluciones.
+  \item \texttt{[X]} Utilizamos evidencia para revisar nuestra comprensión original.
+\end{itemize}
+
+
+\newpage
+
+% ============================================================
+% C5 — ORGANIZAR LA INFORMACIÓN
+% ============================================================
+\section{C5: Organizar la información}
+
+% ---------- C5.1 Usuario y contexto ----------
+\subsection{Usuario y contexto}
+
+\textbf{Situación:} durante el descanso, los estudiantes hacen fila en la cafetería para comprar comida; la fila es larga, algunas personas se cuelan y algunos se van sin comprar o llegan tarde a clase.
+
+\textbf{Usuario principal:} estudiantes de grado 10 que compran en la cafetería del colegio durante el descanso.
+
+\textbf{Justificación de la elección (registro real):}
+Son quienes más cuentan efectos de la fila: 7 de los 8 estudiantes encuestados llegaron tarde, perdieron descanso o se quedaron sin comer (H2). Registro: encuesta «Comprar en la cafetería durante el descanso», 10 respuestas (8 estudiantes y 2 profesores), pasadas a limpio el 20 de octubre de 2026; observación de C2 del 11 de septiembre de 2026, 9:50 a.\,m.
+
+% Una sola representación: elijan UNA de las dos opciones (mapa/diagrama o tabla).
+
+% ----- Opción A: diagrama o mapa (por ejemplo, hecho en diagrams.net) -----
+% Exporten desde diagrams.net como PDF o PNG, súbanlo a Overleaf y descomenten:
+%
+% \begin{figure}[h]
+%   \centering
+%   \includegraphics[width=\textwidth]{nombre_del_archivo}
+%   \caption{\llenar{título de la representación}. Los códigos H1, H2, \dots{} remiten al registro de hallazgos.}
+%   \label{fig:contexto}
+% \end{figure}
+
+% ----- Opción B: tabla integrada de usuario, contexto y recorrido -----
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.4cm} Y@{}}
+    \toprule
+    Elemento & Descripción \\
+    \midrule
+    Qué hace el usuario & Compra algo de comer en la cafetería durante el descanso: hace fila, paga y recibe el pedido. \\
+    Qué necesita lograr & Comprar y comer sin perder el descanso y sin llegar tarde a clase. \\
+    Dificultades que experimenta & Fila larga (H1); pérdida de descanso, quedarse sin comer o llegar tarde (H2); gente que se cuela (H3). \\
+    Lugar & Cafetería del colegio (la opera Asobartolina). \\
+    Momentos relevantes & Comienzo del descanso (hay menos fila, H4); mitad del descanso (hay demasiada fila, según un estudiante). \\
+    Personas relevantes & Estudiantes que compran; personal de la cafetería (no respondió la encuesta); profesores (tienen una cafetería aparte, H5). \\
+    Recursos relevantes & Dinero, carnet y tiquete (H5). \\
+    Relaciones entre lugar, momentos, personas y recursos & La fila es más corta al comienzo del descanso; quien no llega a ese momento espera, vuelve más tarde o se va sin comprar (H4). \\
+    \midrule
+    Acciones \textbf{antes} & Salen de clase y deciden cuándo ir; algunos corren para llegar primero y evitar la fila (H4). \\
+    Acciones \textbf{durante} & Esperan su turno en la fila (8 de 10); algunos vuelven más tarde, se van sin comprar o piden a alguien que les compre (H1, H2). \\
+    Acciones \textbf{después} & Regresan a clase; algunos llegan tarde o sin haber comido (H2). \\
+    \textbf{Dónde aparece la dificultad} & En la espera del turno en la fila (H1) y cuando alguien se cuela (H3). \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Usuario, contexto y recorrido: compra en la cafetería durante el descanso.}
+  \label{tab:contexto}
+\end{table}
+
+% ---------- C5.2 Registro único de hallazgos ----------
+\subsection{Registro único de hallazgos}
+
+\begin{longtable}{@{}p{1.2cm} p{4.6cm} p{4.6cm} p{4.4cm}@{}}
+  \toprule
+  \textbf{Código} & \textbf{Hallazgo (conclusión)} & \textbf{Evidencia y fuente} & \textbf{Relación / pendiente} \\
+  \midrule
+  \endhead
+  H1 & Para la mayoría, la mayor demora es esperar el turno en la fila. &
+       Pregunta 6 (n = 10): 8 marcan esperar el turno. Pregunta 2: 5 de 10 esperaron más de 10 minutos. Encuesta de cafetería. &
+       Se relaciona con H2. Pendiente: cuánto tardan el pago y la preparación del pedido (solo 3 marcaron pagar o preparar). \\
+  H2 & La fila hace que algunos estudiantes pierdan descanso, no coman o lleguen tarde a clase. &
+       Pregunta 5: 8 de 10 cuentan algún efecto. Pregunta 4: 4 se van sin comprar. Un estudiante llegó 2 a 5 minutos tarde; otros dos dicen haber llegado tarde. Encuesta de cafetería. &
+       Consecuencia de H1 y H3. Pendiente: con qué frecuencia pasa (los casos son pocos). \\
+  H3 & La gente que se cuela es una queja repetida. &
+       5 de 10 la mencionan sin que se preguntara (estudiantes y un profesor). La observación de C2 (11 de septiembre de 2026) también registró gente que se cuela. &
+       Agrava H1 y H2. Pendiente: cuántas veces ocurre y en qué momento del descanso. \\
+  H4 & La gente organiza su compra según dónde la fila es más corta: la mayoría va al comienzo. &
+       Pregunta 3: 6 al comienzo, 4 sin momento fijo, 0 a la mitad o al final. Pregunta 4: 8 vuelven más tarde si la fila es larga. &
+       Ajusta el supuesto de C2 («prefieren volver al final»): vuelven más tarde solo si no lograron comprar al comienzo. \\
+  H5 & La experiencia no es igual para todos: dinero, carnet, tiquete y cafetería de profesores. &
+       Pregunta 7 y respuestas abiertas: un estudiante no compra porque no tiene plata; otro dice que el carnet le facilita; otro compra el tiquete en el primer descanso para reclamarlo en el segundo; los profesores tienen cafetería aparte. &
+       Supuesto por verificar: pocos casos. Pendiente: cómo funcionan hoy el carnet y el tiquete. \\
+  % Copien y peguen una fila por cada hallazgo adicional (H4, H5, \dots)
+  \bottomrule
+\end{longtable}
+
+\textbf{Pregunta pendiente más importante:} ¿la demora grande está solo en la fila, o también en pagar y en preparar el pedido?
+
+\newpage
+
+% ============================================================
+% C6 — PRIORIZAR UNA OPORTUNIDAD
+% ============================================================
+\section{C6: Priorizar una oportunidad}
+
+\subsection{Matriz de comparación}
+
+\begin{table}[h]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}Y C{1.9cm} C{1.9cm} C{1.9cm} C{1.3cm}@{}}
+    \toprule
+    \textbf{Oportunidad} & \textbf{Relevancia} & \textbf{Viabilidad} & \textbf{Beneficio} & \textbf{Total} \\
+    \midrule
+    \textbf{A:} los estudiantes de grado 10 pierden descanso y llegan tarde a clase por las filas largas en la cafetería (evidencia: encuesta de 10 respuestas y observación de C2). & 3 & 2 & 2 & 7 \\
+    \textbf{B:} los estudiantes llegan tarde a clase porque los puntos para tomar agua son pocos, quedan lejos y tienen poca fuerza (evidencia: solo lo anotado en C1). & SD & SD & SD & --- \\
+    \textbf{C:} los estudiantes se sienten incómodos al entrar a los baños por el mal olor (evidencia: quejas anotadas en C1). & SD & SD & SD & --- \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Matriz de comparación de oportunidades. SD = sin datos.}
+  \label{tab:matriz}
+\end{table}
+
+\textbf{Relación con los hallazgos y las fuentes:}
+\begin{itemize}[leftmargin=*]
+  \item A $\rightarrow$ H1, H2, H3, H4, H5. Fuente: encuesta de la cafetería (preguntas 2 a 7) y observación de C2 (11 de septiembre de 2026, 9:50 a.\,m.).
+  \item B $\rightarrow$ ningún hallazgo todavía. Fuente: C1, oportunidad 5.
+  \item C $\rightarrow$ ningún hallazgo todavía. Fuente: C1, oportunidad 3.
+\end{itemize}
+
+\textbf{Justificación de los puntajes:}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{A --- Relevancia:} 3. Ocho de 10 cuentan algún efecto en su descanso o su llegada a clase (H2), 5 de 10 esperaron más de 10 minutos (H1) y la observación de C2 vio lo mismo. Limitación: 5 de 10 compran casi nunca, y no se preguntó si es por la fila.
+  \item \textbf{A --- Viabilidad:} 2. Tenemos acceso a los usuarios (ya hicimos 10 encuestas) y a la cafetería para observar. Falta confirmar los permisos con la cafetería (Asobartolina) para cualquier cambio.
+  \item \textbf{A --- Beneficio esperado:} 2. Reducir la espera ayudaría a quienes pierden descanso o llegan tarde (H2), pero parte del problema son los que se cuelan (H3) y la atención (H1, pendiente), que una sola mejora podría no resolver. Es una expectativa razonada, no un resultado demostrado.
+  \item \textbf{B y C --- Relevancia, viabilidad y beneficio:} SD. De B y C solo existe lo anotado en C1. Falta observar y preguntar a los usuarios, como se hizo con la cafetería (C2 a C4), para poder puntuarlas.
+\end{itemize}
+
+\subsection{Oportunidad seleccionada}
+
+Seleccionamos la oportunidad A (total 7 de 9). Es la única de las tres con datos suficientes para compararse: B y C quedaron en SD, así que no tienen total y no se pueden ordenar con puntaje. La relevancia de A se respalda con dos referencias concretas: 8 de 10 usuarios cuentan algún efecto en su descanso o su llegada a clase (H2) y 5 de 10 esperaron más de 10 minutos la última vez (H1); además, la mayoría compra al comienzo del descanso para evitar la fila (H4). El beneficio esperado se apoya en que quienes pierden descanso o llegan tarde (H2) se verían favorecidos si la situación mejora; es una expectativa razonada, no un resultado. Es viable porque ya tenemos acceso a los usuarios y a la cafetería para observar; la limitación es que cualquier cambio necesita permiso de la cafetería. La selección es provisional: falta evidencia de B y C, y falta saber si pagar y preparar el pedido también demoran (H1, pendiente).
+
+\newpage
+
+% ============================================================
+% C7 — DEFINIR EL DESAFÍO
+% ============================================================
+\section{C7: Definir el desafío}\label{sec:c7}
+
+\subsection{Elementos del desafío}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.4cm} Y@{}}
+    \toprule
+    Elemento & Qué precisamos \\
+    \midrule
+    Usuarios & Estudiantes de grado 10 que compran en la cafetería del colegio durante el descanso (usuario principal de C5, «Usuario y contexto»). \\
+    Necesidad & Comprar algo de comer sin perder el descanso y sin llegar tarde a clase (C5). Lo que se lo impide: la espera del turno en la fila (H1) y la gente que se cuela (H3). \\
+    Contexto y alcance & Cafetería del colegio, durante el descanso de la mañana (observación de C2: 11 de septiembre de 2026, 9:50 a.\,m.). Se aborda la experiencia de compra completa, desde que el estudiante llega a la fila hasta que recibe su pedido. Quedan fuera la cafetería de los profesores (H5) y las oportunidades B y C de C6, que no tienen datos. \\
+    Sustento & Oportunidad A, seleccionada en C6, y los hallazgos H1, H2, H3 y H4 de C5 (preguntas 2 a 6 de la encuesta y observación de C2). Pendiente de C6: si pagar y preparar el pedido también demoran (H1); por eso la selección sigue siendo provisional. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Elementos que delimitan el desafío.}
+\end{table}
+
+\subsection{Formulación y revisión}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.4cm} Y@{}}
+    \toprule
+    Paso & Registro \\
+    \midrule
+    Versión inicial & ¿Cómo podríamos reducir la espera de los estudiantes de grado 10 que compran en la cafetería durante el descanso? \\
+    Ajuste y razón & Se cambió «reducir la espera» por el resultado que necesita el usuario. La espera es solo una parte de la dificultad: H1 deja pendiente si pagar y preparar el pedido también demoran, y H3 muestra que el orden de la fila también importa. Así la pregunta no asume una causa que los datos no demuestran. \\
+    Versión final & \textbf{D1:} ¿Cómo podríamos lograr que los estudiantes de grado 10 puedan comprar su comida en la cafetería durante el descanso, sin perder su descanso ni llegar tarde a clase? \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Registro de la formulación del desafío D1.}
+  \label{desafio:D1}
+\end{table}
+
+\textbf{Revisión del desafío:}
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+  \item \textbf{¿Todos entendemos la misma necesidad y el mismo alcance? ¿Qué palabra o parte de la pregunta debemos precisar?}
+    Hay dos palabras por precisar. «Comprar» incluye todo el recorrido: hacer la fila, pagar y recibir el pedido (C5, «Usuario y contexto»). «Descanso» es el descanso de la mañana, que es donde se observó (C2). Con esas dos precisiones la necesidad (comprar sin perder el descanso ni llegar tarde) y el alcance (estudiantes de grado 10 en la cafetería) quedan iguales para los dos integrantes.
+  \item \textbf{¿Qué evidencia respalda el desafío? ¿Hay alguna suposición presentada como un hecho?}
+    Lo respaldan H1 y H2 (5 de 10 esperaron más de 10 minutos; 8 de 10 cuentan algún efecto en su descanso o su llegada a clase), H3 (5 de 10 mencionan que la gente se cuela) y H4 (6 de 10 compran al comienzo del descanso). Son 10 respuestas (8 estudiantes y 2 profesores) y la muestra no es aleatoria. La suposición que se quitó fue presentar la espera en la fila como la única causa: H1 deja pendiente si el pago y la preparación del pedido también demoran.
+  \item \textbf{¿La pregunta permite distintas soluciones o ya impone una? ¿Qué debemos ajustar?}
+    Permite distintas respuestas: no menciona productos, tecnologías ni acciones. La idea de las pantallas de autopedido sigue siendo una suposición (C3--C4, punto 5) y no aparece en la pregunta. No hay más ajustes: la versión final queda como D1.
+\end{enumerate}
+
+% ============================================================
+% C8 — CONECTAR CONOCIMIENTOS
+% ============================================================
+\section{C8: Conectar el desafío con otros conocimientos}\label{sec:c8}
+
+Las conexiones parten del desafío D1 (Cuadro~\ref{desafio:D1}, sección~\ref{sec:c7}). Se eligieron dos disciplinas; la evidencia de cada una sale de los hallazgos de C5.
+
+\begin{table}[H]
+  \centering
+  \footnotesize
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm} Y Y Y@{}}
+    \toprule
+    \textbf{Disciplina y conocimiento} & \textbf{Aporte al desafío} & \textbf{Justificación} & \textbf{Fuente consultada} \\
+    \midrule
+    K1. Economía (Global Economics): decisión con incertidumbre. Tabla de pagos y criterios Maximin, Maximax y valor esperado. &
+      Permite analizar cómo decide un estudiante cuándo ir a comprar si no sabe qué tan larga estará la fila: qué puede pasar en cada caso (comer, conservar el descanso, llegar a tiempo) y qué le conviene más. Ayuda a preguntar qué resultado pesa más para cada usuario. &
+      H4: 6 de 10 compran al comienzo del descanso y 8 de 10 vuelven más tarde si la fila es larga. H2: 8 de 10 cuentan algún efecto. En los dos casos la decisión cambia según cómo esté la fila. &
+      Global Economics, grado 10, primer período: «Decision Rules with Data» (tablas de pagos, Maximin, Maximax y valor esperado). \url{https://nolopez338.github.io/global_economics/grade10/src/G10_T1.html} \\
+    K2. Ética (Filosofía): prueba de la ley universal de Kant (¿puedo querer que mi regla valga para todos?). &
+      Permite examinar por qué colarse perjudica a quienes esperan y qué pasaría si todos lo hicieran. Ayuda a preguntar qué reglas de la fila conocen y aceptan los usuarios. &
+      H3: 5 de 10 mencionan que la gente se cuela sin que se preguntara. En C2 se anotó que, si un amigo se salta el turno, otros también lo hacen. &
+      Kant, I. \textit{Fundamentación de la metafísica de las costumbres}, capítulo 1 (lectura de la clase de Filosofía de 10.º). Material de clase, sin enlace. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Conexiones disciplinares K1 y K2.}
+  \label{tab:conexiones}
+\end{table}
+
+\textbf{Cómo se complementan.} K1 ayuda a entender cómo decide cada estudiante frente a la fila; K2 ayuda a entender por qué el orden de la fila importa para todos, ya que quien se cuela cambia lo que les pasa a los que esperan y, con eso, las decisiones que analiza K1.
+
+\textbf{Qué falta aprender o verificar antes de usarlas.}
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+  \item K1: qué resultado pesa más para cada usuario (comer, conservar el descanso o llegar a tiempo) y si de verdad eligen el momento según el largo de la fila. Seis de 10 dieron como razón que hay menos fila o no llegar tarde, pero la encuesta no preguntó cómo deciden.
+  \item K2: qué reglas de la fila conocen los usuarios y si las consideran justas. Se usa como criterio para examinar la situación, no para juzgar a nadie.
+\end{itemize}
+
+\textbf{Consultado e hipótesis.} Son conocimientos consultados K1 y K2. Son hipótesis del grupo, todavía no consultadas, que quienes se cuelan lo hagan por hambre o por falta de tiempo (C2) y que el carnet y el tiquete cambien la experiencia de compra (H5).
+
+\newpage
+
+% ============================================================
+% C9 — EXPLORAR IDEAS
+% (la guía prohíbe que la IA invente ideas: las ponen los integrantes)
+% ============================================================
+\section{C9: Explorar ideas}\label{sec:c9}
+
+\subsection{Referencias del proyecto}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.4cm} Y@{}}
+    \toprule
+    Referencia & Localización y pendientes \\
+    \midrule
+    Desafío D1 & C7, «Formulación y revisión». \\
+    Oportunidad priorizada & Oportunidad A, C6, «Oportunidad seleccionada». La selección es provisional. \\
+    Usuario y hallazgos & C5: representación del usuario en «Usuario y contexto»; hallazgos H1 a H5 en «Registro único de hallazgos». \\
+    Conexiones K1 y K2 & C8, tabla de conexiones disciplinares. \\
+    Necesidad respaldada & H1, H2 y H3 (C5). \\
+    Supuestos por verificar & La idea de las pantallas de autopedido, que no tiene evidencia (C3--C4, punto 5); el tiempo del pago y de la preparación del pedido (H1, pendiente); H5, con pocos casos. \\
+    Correcciones anteriores & No aplica: no se encontró ninguna inconsistencia entre C5, C6, C7 y C8. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Referencias de C9 a los resultados anteriores.}
+\end{table}
+
+\subsection{Registro único de ideas exploratorias}
+
+Aportes individuales: tres ideas diferentes por integrante, generadas de manera independiente durante cinco minutos. Aportes colaborativos: dos ideas nuevas o modificadas del grupo. Todas permanecen abiertas: no se clasifican, no se eligen y no se desarrollan.
+
+\begin{table}[H]
+  \centering
+  \footnotesize
+  \begin{tabularx}{\textwidth}{@{}p{1.0cm} Y Y >{\raggedright\arraybackslash}p{2.7cm} Y@{}}
+    \toprule
+    \textbf{Código} & \textbf{Idea: descripción breve} & \textbf{Necesidad que intenta atender (C5)} & \textbf{Autoría} & \textbf{Tipo, origen y cambio} \\
+    \midrule
+    I1 & Pantallas de autopedido: el estudiante elige y paga en una pantalla, se aleja y recoge su pedido cuando sale su número. & Comprar sin perder el descanso ni llegar tarde (H1, H2). & Sebastián Lozano & Individual; propuesta propia. \\
+    I2 & Dar un número de turno al llegar a la cafetería, para que el orden quede definido y nadie se cuele. & Que se respete el orden de la fila (H3). & Sebastián Lozano & Individual; propuesta propia. \\
+    I3 & Una pantalla o letrero a la entrada que muestre qué tan larga está la fila, para que cada uno decida cuándo ir. & Elegir cuándo comprar sin perder el descanso (H4, H2). & Sebastián Lozano & Individual; propuesta propia. \\
+    I4 & Pedir el onces desde el salón antes del descanso y recogerlo al comienzo, en un punto aparte. & Comprar al comienzo, cuando hay menos fila (H4, H1). & Alejandro Camargo & Individual; propuesta propia. \\
+    I5 & Separar el pago de la entrega: se paga en un punto y el pedido se recoge en otro. & Reducir lo que demora comprar si pagar y preparar el pedido también pesan (H1, pendiente). & Alejandro Camargo & Individual; propuesta propia. \\
+    I6 & Turnos por curso: cada día un grupo de cursos va primero a la cafetería. & Que la fila no se llene toda al comienzo y se respete el orden (H4, H3). & Alejandro Camargo & Individual; propuesta propia. \\
+    \midrule
+    IC1 & Pantalla de autopedido que cobra con carnet, tiquete o efectivo, y el pedido se recoge en una ventanilla aparte. & Comprar sin perder el descanso (H1, H2); que el pago no excluya a nadie (H5). & Sebastián Lozano y Alejandro Camargo & Colaborativa. Origen: I1 e I5. Se combinó el autopedido (I1) con separar pago y entrega (I5). Ajustada en C10: acepta carnet y tiquete (H5). Vínculo con K1: permite comparar qué conviene según qué tan larga esté la fila. \\
+    IC2 & Pedido anticipado con número: se pide desde el salón antes del descanso, el pedido recibe un número que fija el orden y se recoge al comienzo. & Que se respete el orden (H3) y comprar al comienzo del descanso (H4, H1). & Sebastián Lozano y Alejandro Camargo & Colaborativa. Origen: I4 e I2. Se amplió el pedido anticipado (I4) con el número de turno (I2). Ajustada en C10: también se puede pedir en la fila (H4, H5). Vínculo con K2: el número hace que el orden sea el mismo para todos. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Registro único de ideas exploratorias.}
+\end{table}
+
+\subsection{Participación, escucha y colaboración}
+
+\begin{table}[H]
+  \centering
+  \footnotesize
+  \begin{tabularx}{\textwidth}{@{}p{2.6cm} Y Y Y@{}}
+    \toprule
+    \textbf{Integrante} & \textbf{Idea ajena considerada} & \textbf{Pregunta realizada} & \textbf{Aporte a la propuesta ajena} \\
+    \midrule
+    Sebastián Lozano & I4 (Alejandro). & ¿Cómo pediría alguien que ese día no tiene plata o que no sabe qué va a querer antes del descanso? & Propuso agregar el número de turno de I2 para que el orden sea claro: IC2. \\
+    Alejandro Camargo & I1 (Sebastián). & ¿Qué demora más hoy: la fila, el pago o preparar el pedido? & Propuso separar el pago de la entrega (su idea I5) para que la pantalla solo cobre: IC1. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Registro de participación y escucha.}
+\end{table}
+
+% ============================================================
+% C10 — COMPRENDER AL USUARIO
+% ============================================================
+\section{C10: Comprender al usuario antes de proponer}\label{sec:c10}
+
+\subsection{Examen de dos ideas con evidencia existente}
+
+Se examinan dos ideas distintas del registro de C9, ambas colaborativas: IC1 e IC2. El examen usa solo los registros que ya existen, sin nuevas entrevistas ni observaciones. Una necesidad documentada no demuestra que la idea funcionará ni que el usuario la aceptará.
+
+\begin{table}[H]
+  \centering
+  \scriptsize
+  \begin{tabularx}{\textwidth}{@{}p{0.8cm} Y Y Y Y Y@{}}
+    \toprule
+    \textbf{Idea} & \textbf{Usuario: evidencia documentada} & \textbf{Supuestos sin verificar} & \textbf{Información desconocida} & \textbf{Condiciones o límites} & \textbf{Ajuste y respaldo} \\
+    \midrule
+    IC1 & Necesidad: comprar sin perder el descanso. H1 y H2: 5 de 10 esperaron más de 10 minutos y 8 de 10 cuentan algún efecto (encuesta de la cafetería y observación de C2, 11 de septiembre de 2026). Sobre pantallas, pago por pantalla o ventanilla aparte: sin evidencia disponible. & Que los estudiantes la usarían y la entenderían (la encuesta no preguntó por ella, C3--C4 punto 5). Que la demora está en pagar o en entregar, no solo en la fila (H1, pendiente). Que quienes usan carnet o tiquete podrían pagar en la pantalla. & Cuánto tardan hoy el pago y la entrega. Se podría aclarar midiendo cada paso en la cafetería y preguntando al personal de Asobartolina, que no respondió la encuesta. Si los estudiantes aceptarían pagar en una pantalla. & Debe poder usarse con carnet o tiquete, no solo con plata en el momento: un estudiante no compra por no tener plata, otro usa el carnet y otro compra el tiquete (H5). Necesita permiso de la cafetería (C6, viabilidad). & Cambio: acepta carnet y tiquete (H5, pocos casos). Separar pago y entrega queda como posibilidad hasta saber dónde está la demora (H1). Actualizada en la fila IC1 del registro. \\
+    IC2 & Necesidad: comprar al comienzo, cuando hay menos fila, y que se respete el orden. H4: 6 de 10 compran al comienzo y ninguno a la mitad o al final. H3: 5 de 10 mencionan que la gente se cuela (encuesta de la cafetería y observación de C2). Sobre pedir desde el salón: sin evidencia disponible. & Que los estudiantes saben qué quieren antes del descanso y prefieren pedir desde el salón. Que la cafetería puede preparar pedidos con anticipación. Que un número basta para que el orden se respete. & Si pedir antes les sirve a quienes no tienen plata ese día o no deciden hasta ver la comida (H5, pocos casos). Si la cafetería puede preparar pedidos con anticipación; se aclararía preguntando a Asobartolina. & No debe obligar a pagar antes a quien no tiene dinero en ese momento (H5). Debe mantener que se compre al comienzo del descanso (H4) y respetar el orden de los números (H3). & Cambio: quien no pidió antes también puede pedir en la fila, con su número (H4, H5). Sin respaldo todavía sobre la aceptación. Actualizada en la fila IC2 del registro. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Examen de dos ideas con lo que se sabe del usuario.}
+\end{table}
+
+\subsection{Por qué comprender al usuario orienta las ideas}
+
+\textbf{Idea examinada de referencia:} IC1.
+
+Proponer IC1 solo porque las pantallas de autopedido nos gustan sería un riesgo: estaríamos resolviendo un problema que imaginamos nosotros y no necesariamente el que viven los estudiantes. Lo único respaldado es que pierden descanso; que una pantalla lo evite habría que demostrarlo. La evidencia también muestra que no todos compran en las mismas condiciones, así que una idea pensada para quien siempre tiene dinero a la mano dejaría a algunos por fuera y obliga a limitarla. El supuesto que más importa verificar antes de desarrollarla es dónde está la demora, porque si pagar casi no demora, la pantalla ayudaría poco.
+
+\end{document}
